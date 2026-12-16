@@ -25,6 +25,9 @@ spec:
           flinkVersion: v2_1
           flinkConfiguration:
             taskmanager.numberOfTaskSlots: "2"
+            # The job has no checkpointing, so Flink would otherwise never
+            # restart it: one Kafka hiccup would fail it for good.
+            restart-strategy.type: exponential-delay
           serviceAccount: flink
           jobManager:
             resource:
