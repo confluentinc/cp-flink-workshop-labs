@@ -31,8 +31,7 @@ The contract with `cp-flink-workshop` is that its lab instructions reference the
 
 - **Two different clusters.** lab-01 assets target the hand-built `flink-lab` cluster (FlinkEnvironment `flink-env`, CMFRestClass in namespace `operator`). lab-02 and lab-04 target the Lab 02 GitOps `flink-demo` cluster (FlinkEnvironment `default`, CMFRestClass `cmf-rest-class` in namespace `flink`). The differing names and namespaces are correct, not a bug.
 - **This repo is public; `cp-flink-workshop` is internal.** When migrating or syncing assets from the workshop, do not carry over internal-only content (hostnames, credentials, facilitator notes) — only attendee-facing assets belong here.
-- **Lab 04's Tekton pipeline clones this repo's `main` branch** (`lab-04/resources/tekton/pipelinerun.yaml` + `task-fetch-source.yaml`). Lab-04 asset changes only take effect for attendees once merged to `main`; renaming the repo breaks the lab.
-- **Cutover pending:** the workshop decks still reference their local `labs/resources/` copies. Until those are repointed at this repo and deleted, the two repos hold duplicate assets that must be kept in sync manually.
+- **Lab 04's Tekton pipeline clones this repo's `main` branch by default** (`lab-04/resources/tekton/pipelinerun.yaml` + `task-fetch-source.yaml`). The lab guide overrides `repo-url` with each attendee's fork, which starts as a copy of `main`, so Lab-04 asset changes only take effect for attendees once merged to `main`. Renaming the repo breaks the lab.
 - Never commit `lab-04/resources/ci-app/target/` build output (gitignored at root and in `ci-app/.gitignore`).
 - Secrets in manifests are placeholder values that attendees substitute — keep it that way.
 
