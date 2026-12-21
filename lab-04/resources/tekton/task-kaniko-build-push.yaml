@@ -19,3 +19,7 @@ spec:
         - --destination=$(params.image):$(params.tag)
         - --insecure
         - --skip-tls-verify
+        # Retry the base-image download instead of failing the whole run
+        # on one dropped connection.
+        - --image-download-retry=3
+        - --image-fs-extract-retry=3
