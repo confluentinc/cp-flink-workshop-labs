@@ -21,7 +21,7 @@ Assets are grouped by the lab that uses them, following the workshop's lab numbe
 | `lab-01/resources/` | Lab 01 - Install CP Flink by Hand | kind cluster config, Postgres, CFK/CMF platform manifests |
 | `lab-02/resources/` | Lab 02 - Stand Up the Sandbox and Deploy Your First Workloads | FlinkApplication manifest |
 | `lab-04/resources/` | Lab 04 - Build an End-to-End CI Pipeline | `ci-app/` Maven Flink job, Avro schema, Tekton pipeline and tasks |
-| `lab-05/resources/` | Lab 05 | Placeholder — assets to be added |
+| `lab-05/resources/` | Lab 05 - AI-Powered Fraud Detection | kind cluster, CP/CMF manifests, Flink SQL detection, RAG enricher and LLM verdict agent (`agent/`), MongoDB vector search, agentgateway policies, deploy and verify scripts |
 
 Lab 02 also bootstraps the `flink-demo` cluster from the [confluent-platform-gitops](https://github.com/osowski/confluent-platform-gitops) repository. Lab 03 has no assets yet.
 

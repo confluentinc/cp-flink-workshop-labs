@@ -45,7 +45,7 @@ step-by-step version with checks and fixes for each step is [`docs/DEPLOY.md`](d
 > free disk**, and about **11 GB of downloads** on the first run (container images and the local AI
 > models). Tested end to end on **Apple Silicon Macs**; 16 GB Macs, Intel Macs and Linux are
 > expected to work but not tested end to end ([Supported environments](#supported-environments)).
-> Questions or problems: [GitHub issues](https://github.com/ManiselvanSE/Confluent-AI-Lab/issues).
+> Questions or problems: [GitHub issues](https://github.com/confluentinc/cp-flink-workshop-labs/issues).
 
 ### 1. Install the tools (once)
 
@@ -61,8 +61,8 @@ step-by-step version with checks and fixes for each step is [`docs/DEPLOY.md`](d
 ### 2. Get the lab
 
 ```bash
-git clone https://github.com/ManiselvanSE/Confluent-AI-Lab.git
-cd Confluent-AI-Lab/cp-flink-fraud-detection-rag      # every command below runs from here
+git clone https://github.com/confluentinc/cp-flink-workshop-labs.git
+cd cp-flink-workshop-labs/lab-05/resources      # every command below runs from here
 ```
 
 Optional, for the better 7B model when Docker has under 18 GiB: `echo 'OLLAMA_MODEL=qwen2.5:7b' > local.env`.
